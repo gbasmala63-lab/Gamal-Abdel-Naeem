@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gamal Abdel_Naeem| Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <!-- <img src="./assets/uni-logo.png" alt="University Logo" class="brand__logo"> -->
+        <span class="brand__text" data-i18n="portfolio">Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" data-i18n="about_title">About</a>
+        <a href="#skills" data-i18n="skills_title">Skills</a>
+        <a href="#projects" data-i18n="projects_title">Professional Journey & Current Role</a>
+        <a href="#contact" data-i18n="contact_title">Contact</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button id="themeToggle" class="btn btn--ghost" type="button" aria-label="Toggle dark mode">
+          🌙
+        </button>
+        <button id="langToggle" class="btn btn--ghost" type="button" aria-label="Switch language">
+          AR
+        </button>
+        <a class="btn" href="./assets/CV (2).pdf" target="_blank" rel="noopener" data-i18n="Download_cv">Download CV</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="mobileMenu" hidden>
+      <div class="container mobileMenu__inner">
+        <a href="#about" class="mobileLink" data-i18n="about_title">About</a>
+        <a href="#skills" class="mobileLink" data-i18n="skills_title">Skills</a>
+        <a href="#projects" class="mobileLink" data-i18n="projects_title">Projects</a>
+        <a href="#contact" class="mobileLink" data-i18n="contact_title">Contact</a>
+        <div class="mobileMenu__actions">
+          <button id="themeToggleMobile" class="btn btn--ghost" type="button">🌙</button>
+          <button id="langToggleMobile" class="btn btn--ghost" type="button">AR</button>
+          <a class="btn" href="./assets/cv.pdf" target="_blank" rel="noopener" data-i18n="Download_cv">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero__grid">
+
+
+        <div class="hero__content">
+          <p class="pill" data-i18n="hero_pill">Senior Water Treatment & Desalination Expert</p>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero_hi">Hi, I'm</span>
+            <span class="hero__name" data-i18n="hero_name">Gamal Abdel Naeem</span>
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero_subtitle">
+            Expert in Reverse Osmosis (RO) & Ultrafiltration (UF) systems with over 19 years of experience.
+             Specialist in producing Demin Water for critical industrial processes in the Fertilizer and Ceramics sectors.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#projects" data-i18n="hero_btn_projects">View Professional Journey</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero_btn_contact">Contact Me</a>
+          </div>
+
+          <div class="hero__meta">
+            <span class="metaItem">📍 <span data-i18n="hero_location">Suez, Egypt</span></span>
+            <span class="metaItem">🏢<span data-i18n="hero_degree">Suez Company for Fertilizers (SCFP)</span></span>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">
+              <!-- Replace with your photo: assets/profile.jpg -->
+              <img src="./assets/GAMAL.jpg" alt="" />
+            </div>
+            <div class="profile__info">
+              <h2 class="profile__name" data-i18n="hero_name">Gamal Abdel Naeem</h2>
+              <p class="profile__role" data-i18n="profile_role">Senior Plant Technician</p>
+              <div class="profile__links">
+              <a href="mailto:01020980015f@gmail.com">Email</a>
+              <a href="https://www.facebook.com/share/1B8TviWX7J/" target="_blank"
+                rel="noopener">Facebook</a>
+              <a href="https://https://www.linkedin.com/in/%D8%AC%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D9%81%D9%89-956a58374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app/" target="_blank" rel="noopener">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num">30</div>
+              <div class="stat__label" data-i18n="stat_projects">Years of Experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">6</div>
+              <div class="stat__label" data-i18n="stat_certificates">Companies</div>
+            </div>
+            <!-- <div class="stat">
+              <div class="stat__num">1</div>
+              <div class="stat__label" data-i18n="stat_internships">Internships</div>
+            </div>-->
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="about_title">About Me</h2>
+          <p class="muted" data-i18n="about_subtitle"></p>
+        </div>
+
+        <div class="card">
+          <p data-i18n="about_text">
+            A Senior Water Treatment Specialist with a deep-rooted mechanical background since 1992.
+             With over 30 years of industrial experience, I specialize in managing complex Groundwater
+              Desalination (RO) and Ultrafiltration (UF) systems. My expertise lies in producing high-purity 
+              Demin Water for critical industries like Fertilizers and Ceramics. I am dedicated to maintaining 
+              the highest standards of production continuity, chemical precision (CIP), and operational safety in large-scale industrial 
+              environments.
+          </p>
+
+          <div class="grid2">
+            <div>
+              <h3 class="h3" data-i18n="about_highlights">Highlights</h3>
+              <ul class="list">
+                <li data-i18n="hl1">Expert in RO & UF groundwater desalination systems.</li>
+                <li data-i18n="hl2">Specialized in high-purity Demin Water production for critical industrial boilers.</li>
+                <li data-i18n="hl3">Highly skilled in Chemical Cleaning (CIP) and Ion Exchange Resin Regeneration.</li>
+                <li data-i18n="hl4">Extensive experience in managing industrial wastewater treatment (Ceramics sector).</li>
+                <li data-i18n="h15">Committed to strict safety protocols and production continuity in high-pressure plants.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="h3" data-i18n="about_education">Education</h3>
+              <ul class="list">
+                <li><strong data-i18n="edu1">Diploma in Mechanical Installations</strong> </li>
+                <li><span data-i18n="edu1b">Technical Industrial Education - Class of 1992</span></li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="skills_title">Skills</h2>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Water Treatment</span>
+          <span class="chip">RO & UF Systems</span>
+          <span class="chip">Mechanical Maintenance</span>
+          <span class="chip">Industrial Safety</span>
+          <span class="chip">Chemical Analysis</span>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_tech">Technical</h3>
+            <ul class="list">
+              <li data-i18n="tech1">RO & UF Plant Operation</li>
+              <li data-i18n="tech2">Demin Water Production </li>
+              <li data-i18n="tech3">CIP & Resin Regeneration </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_tools">Tools</h3>
+            <ul class="list">
+              <li data-i18n="tools1">Water Analysis Kits</li>
+              <li data-i18n="tools2">Dosing Pumps & Sensors</li>
+              <li data-i18n="tools3">Industrial Control Systems</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_soft">Soft Skills</h3>
+            <ul class="list">
+              <li data-i18n="soft1">Troubleshooting</li>
+              <li data-i18n="soft2">Operational Leadership</li>
+              <li data-i18n="soft3">Crisis Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="projects_title">Professional Journey & Current Role</h2>
+        </div>
+
+        <div class="grid">
+          <!-- Project Card -->
+          <article class="project card">
+            <div class="project__thumb">
+              <img src="./assets/GAMAL 2.jpeg" alt="Project screenshot placeholder" />
+            </div>
+            <h3 class="h3">Suez Company for Fertilizers - SCFP</h3>
+            <p class="muted" data-i18n="p1_desc">
+              <li data-i18n="p1_intro">Over 30 years of technical expertise in industrial water treatment and mechanical systems.</li>
+            <li data-i18n="p1_li1">Leading the operation of RO & UF desalination plants at Suez Fertilizers Company.</li>
+            <li data-i18n="p1_li2">Specialized in Demin Water production for critical industrial boilers and acid plants.</li>
+            <li data-i18n="p1_li3">Proven track record in managing industrial wastewater treatment at Ceramica Cleopatra.</li>
+            <li data-i18n="p1_li4">Expert in Chemical Cleaning (CIP), Resin Regeneration, and Field Water Analysis.</li>
+            <li data-i18n="p1_li5">Committed to maintaining peak production efficiency and strict safety standards.</li>
+             </p>
+            
+            <div class="project__tags">
+              <span class="tag">Water Treatment</span><span class="tag">RO & UF Systems</span>
+            </div>
+
+          </article>
+
+          <!-- <article class="project card">
+            <div class="project__thumb">
+              <img src="./assets/project2.jpeg" alt="Project screenshot placeholder" />
+            </div>
+            <h3 class="h3">Industrial Safety & Risk Assessment</h3>
+            <p class="muted" data-i18n="p2_desc">A technical project analyzing safety procedures in industrial or marine
+              environments, including hazard identification and preventive measures.</p>
+            <div class="project__tags">
+              <span class="tag">Safety Standards</span><span class="tag">Risk Assessment</span>
+            </div>
+
+          </article>
+
+          <article class="project card">
+            <div class="project__thumb">
+              <img src="./assets/project3.jpeg" alt="Project screenshot placeholder" />
+            </div>
+            <h3 class="h3">Energy Systems Practical Application</h3>
+            <p class="muted" data-i18n="p3_desc">A hands-on project involving basic electrical or mechanical systems
+              used in industrial and energy environments.</p>
+            <div class="project__tags">
+              <span class="tag">Energy Systems</span><span class="tag">Technical Application</span>
+            </div>
+
+          </article>-->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="contact_title">Contact</h2>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="h3" data-i18n="contact_quick">Quick Links</h3>
+            <div class="contactLinks">
+              <a class="btn" href="mailto:01020980015f@gmail.com">Email</a>
+              <a class="btn btn--ghost" href="https://www.facebook.com/share/1B8TviWX7J/" target="_blank"
+                rel="noopener">Facebook</a>
+              <a class="btn btn--ghost" href="https://https://www.linkedin.com/in/%D8%AC%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D9%81%D9%89-956a58374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app/" target="_blank"
+                rel="noopener">LinkedIn</a>
+            </div>
+
+          </div>
+
+          <form class="card form" id="contactForm">
+            <label>
+              <span data-i18n="form_name">Your name</span>
+              <input required name="name" type="text" placeholder="Name" />
+            </label>
+
+            <label>
+              <span data-i18n="form_email">Your email</span>
+              <input required name="email" type="email" placeholder="you@example.com" />
+            </label>
+
+            <label>
+              <span data-i18n="form_message">Message</span>
+              <textarea required name="message" rows="5" placeholder="Write your message..."></textarea>
+            </label>
+
+            <button class="btn" type="submit" data-i18n="form_send">Send</button>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>© <span id="year"></span> <span class="footerName">Gamal Abdel Naeem</span></span>
+        <a href="#home" class="toTop" data-i18n="back_to_top">Back to top ↑</a>
+      </div>
+    </footer>
+  </main>
+
+   <script src="./script.js"></script>
+</body>
+
+</html>
